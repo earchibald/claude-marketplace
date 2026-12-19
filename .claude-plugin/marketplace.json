@@ -5,7 +5,7 @@
   },
   "metadata": {
     "description": "Personal Claude Code plugin marketplace",
-    "version": "1.0.19"
+    "version": "1.0.20"
   },
   "plugins": [
     {
@@ -42,6 +42,13 @@
       "description": "Marks machine-sounding sentences in Claude's writing and tells Claude to write them again in plain words. It checks chat replies, prose files, commit messages, and pull requests",
       "category": "developer-tools",
       "tags": ["writing", "style", "plain-english", "lint", "hooks", "skill"]
+    },
+    {
+      "name": "grocy",
+      "source": { "source": "url", "url": "https://github.com/earchibald/grocy-mcp.git" },
+      "description": "Manage a self-hosted Grocy: stock, shopping lists, recipes, meal plans, chores and tasks. Asks for the server URL and an API key, which it keeps in the system keychain",
+      "category": "productivity",
+      "tags": ["grocy", "pantry", "groceries", "mcp", "home"]
     }
   ]
 }
